@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 import streamlit as st
-out=Path(__file__).resolve().parents[1]/'outputs/final'
+out=Path(__file__).resolve().parents[1]/'Output/Final'
 st.title('Nestlé | Profitability and volatility diagnostics')
 st.caption('Retrospective research; not a trading system.')
 if not (out/'model_metrics.csv').exists(): st.error('Run main.py first'); st.stop()
